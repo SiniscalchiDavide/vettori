@@ -1,0 +1,18 @@
+.main-container {
+    background-color: #cccccc; 
+    padding: 20px;
+    min-height: 400px;
+    width: fit-content;
+    min-width: 300px;
+    border: 1px solid #999;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+}
+
+.container-label {
+    text-align: right;
+    font-family: sans-serif;
+    margin-bottom: 5px;
+}

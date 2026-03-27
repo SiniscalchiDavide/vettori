@@ -1,0 +1,18 @@
+.macchina-card {
+    background-color: #d1e7f5;
+    border: 1px solid #666;
+    padding: 10px 15px;
+    margin-bottom: 5px;
+    font-family: sans-serif;
+    color: #000;
+    display: flex;
+    align-items: center;
+}
+.nome-macchina {
+    font-weight: bold;
+    margin-right: 5px;
+}
+.pezzi-lista {
+    font-weight: normal;
+    color: #333;
+}
